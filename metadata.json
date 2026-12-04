@@ -1,0 +1,6 @@
+{
+  "name": "Study Planner",
+  "description": "A modern, student-friendly Study Planner to manage daily study tasks, track academic progress, and organize coursework.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

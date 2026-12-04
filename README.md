@@ -1,11 +1,41 @@
-<div align="center">
+# Study Planner
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A modern, responsive Study Planner web application built with React, TypeScript, and Tailwind CSS to help students manage daily study tasks and track academic progress.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Add Tasks**: Create study tasks with a title, subject, due date, and priority (`High`, `Medium`, `Low`).
+- **View & Organize**: Filter by status (`All`, `Pending`, `Completed`), filter by subject or priority, search by title or subject, and sort by due date, priority, or newest.
+- **Update & Complete**: Edit existing task details and toggle completion status directly from the task list.
+- **Delete with Undo**: Remove unwanted tasks with an undo notification, or clear all completed tasks at once.
+- **Progress Dashboard**: Track total tasks, completed tasks, pending tasks, and overall completion percentage.
+- **Local Storage Persistence**: All tasks are saved automatically in the browser's `localStorage` (`study_planner_tasks_v1`) so data persists across page refreshes.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Running Locally
 
-</div>
+### Prerequisites
+
+- Node.js 18+ and npm
+
+### Setup & Start
+
+1. Install dependencies:
+
+```bash
+npm install
+```
+
+2. Start the development server (runs on port 3000):
+
+```bash
+npm run dev
+```
+
+3. Open your browser to `http://localhost:3000`.
+
+### Build for Production
+
+```bash
+npm run build
+npm run preview
+```
